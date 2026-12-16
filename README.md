@@ -21,7 +21,7 @@ launching, and maintaining my own tools. [dribdrab.studio](https://dribdrab.stud
 </table>
 
 <p align="left">
-  <img src="./dribdrab_ProfilePicture.png" width="240" alt="Oscar Cauchois" />
+  <img src="./Monstera_FullPlantPot_WSketch_01.png" width="240" alt="Office plant" />
   <br />
   <a href="https://dribdrab.studio">
     <img src="./SVG%20dribdrab_SignatureType_Hollow_Mono.png" width="112" alt="dribdrab signature" />
