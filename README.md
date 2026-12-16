@@ -1,10 +1,11 @@
 ### Hey there 👋, 
 Hey there, I'm dribdrab. A full-stack creative engineer based in Australia. 
 I design and build brand identities, software, and digital systems, alongside independently developing, 
-launching, and maintaining my own tools. [dribdrab.studio](https://dribdrab.studio/) <br>
+launching, and maintaining my own tools. 
+<br>
 
 
-
+- 📌 Portfolio: [dribdrab.studio](https://dribdrab.studio/) 
 - 🌱 Student at The University Of The Sunshine Coast
 - 📫 contact@dribdrab.studio
 
