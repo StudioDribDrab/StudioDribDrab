@@ -11,7 +11,7 @@ launching, and maintaining my own tools.
 
 <table>
   <tr>
-    <td>🌤️</td>
+    <td><img src="./Stratos_Weather_Icon.svg" width="24" height="24" alt="Stratos Weather" /></td>
     <td>indie developer and designer of Stratos Weather.</td>
     <td>
       <a href="https://stratos.dribdrab.studio">
