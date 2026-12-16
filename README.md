@@ -20,7 +20,7 @@ launching, and maintaining my own tools. [dribdrab.studio](https://dribdrab.stud
   </tr>
 </table>
 
-<p align="center">
+<p align="left">
   <img src="./dribdrab_ProfilePicture.png" width="240" alt="Oscar Cauchois" />
   <br />
   <a href="https://dribdrab.studio">
