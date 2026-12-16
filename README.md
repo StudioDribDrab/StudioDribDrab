@@ -19,3 +19,13 @@ launching, and maintaining my own tools. [dribdrab.studio](https://dribdrab.stud
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://dribdrab.studio">
+    <img src="./SVG%20dribdrab_SignatureType_Hollow_Mono.png" height="36" alt="dribdrab signature" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://dribdrab.studio">
+    <img src="./SVG_dribdrabstudio_barcode.svg" height="36" alt="dribdrab.studio barcode" />
+  </a>
+</p>
